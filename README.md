@@ -524,27 +524,6 @@ $ pnpm agent "buy me a weather API"
   Here's the weather data: { temperature: 72, ... }
 ```
 
----
-
-## Hackathon Track Alignment
-
-### Track 5: Autonomous Payments & Monetized Skills
-
-SuperPage is an **x402-integrated OpenClaw skill** that charges USDC fees per resource access:
-
-- **Preview + Confirm flow** — agent shows price, waits for user approval, then pays
-- **Micro-payments** — resources priced from $0.01 to $5.00 USDC
-- **12 MCP tools** — full marketplace operations from any LLM
-- **Revenue for creators** — on-chain USDC payments directly to resource creators
-- **Reusable skill** — any OpenClaw agent can install `superpage-x402` and start paying for resources
-
-### Also applicable:
-
-- **Track 1: Agent Execution & Real World Actions** — autonomous shopping, wallet management, Shopify checkout
-- **Track 2: Agent-Powered Productivity & DeFi Tools** — portfolio tracking, payment automation
-- **Track 3: Developer Infrastructure** — x402 SDK, MCP server, A2A protocol implementation
-
----
 
 ## Security
 
@@ -570,27 +549,8 @@ SuperPage is an **x402-integrated OpenClaw skill** that charges USDC fees per re
 - **ERC-8004 Registration**: `GET /.well-known/agent-registration.json`
 
 ---
-
-## Links
-
-| Resource | URL |
-|----------|-----|
-| **Live Demo** | [superpa.ge](https://superpa.ge) |
-| **Telegram Bot** | [@HeySuperioBot](https://t.me/HeySuperioBot) |
-| **GitHub** | [AIProjects402/superpage](https://github.com/AIProjects402/superpage) |
-| **x402 Protocol** | [x402.org](https://x402.org) |
-| **OpenClaw** | [openclaw.ai](https://openclaw.ai) |
-| **MCP Docs** | [modelcontextprotocol.io](https://modelcontextprotocol.io) |
-| **ERC-8004** | [EIP-8004](https://eips.ethereum.org/EIPS/eip-8004) |
-| **AP2 Spec** | [google-agentic-commerce/ap2](https://github.com/google-agentic-commerce/ap2) |
-| **Base Sepolia** | [base.org](https://base.org) |
-
----
-
 <div align="center">
 
 **SuperPage** — The x402 Payment Skill for the Agent Internet
-
-Built for SURGE × OpenClaw Hackathon 2026
 
 </div>
