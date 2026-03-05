@@ -11,28 +11,10 @@
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-orange)](https://openclaw.ai)
 [![MCP Protocol](https://img.shields.io/badge/MCP-Integrated-purple)](https://modelcontextprotocol.io)
 
-**SURGE × OpenClaw Hackathon — February 2026**
-
-[Live Demo](https://superpa.ge) · [Telegram Bot](https://t.me/HeySuperioBot) · [Documentation](#documentation)
 
 </div>
 
----
 
-## Hackathon Submission
-
-**Track:** Autonomous Payments & Monetized Skills
-
-**What it is:** An OpenClaw skill + marketplace platform that gives any AI agent the ability to spend USDC to access premium APIs, digital content, and Shopify products — all through a trustless x402 payment flow running on Base Sepolia.
-
-**Built With:**
-- **OpenClaw** — Local-first agent runtime (Telegram bot + skill system)
-- **x402 Protocol** — HTTP 402 payment-gated resources
-- **Base Sepolia** — EVM L2 for on-chain USDC payments
-- **A2A Protocol** — Agent-to-agent communication (JSON-RPC 2.0)
-- **AP2** — Google's Agent Payments Protocol (mandate-based shopping)
-- **MCP** — Model Context Protocol (Claude Desktop integration)
-- **ERC-8004** — On-chain agent identity & reputation
 
 ---
 
